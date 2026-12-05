@@ -4,7 +4,7 @@
 
 # Clearcart: the neighbour boy who helps Grandma check out
 
-**Sea × OpenAI Regional Codex Hackathon · Malaysia · Team Bridge**
+**Sea × OpenAI Regional Codex Hackathon · Malaysia**
 
 Grandma Mary, 72, wants to buy her grandson Daniel a Christmas present on her own. All she knows is "the wizard boy with glasses, Lego". Shopping apps beat her with tiny text, vouchers, variants, address pickers and delivery options. **Clearcart is a voice helper called Momo that talks it through with her, finds the right set and walks her through every checkout step out loud. She taps once, on Buy.**
 
