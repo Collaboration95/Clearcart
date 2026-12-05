@@ -1,0 +1,23 @@
+{
+  "name": "Grandma Mary",
+  "addresses": [
+    { "id": "home", "label": "Home", "sub": "12 Jalan Bendahara, Ipoh", "default": true },
+    { "id": "daniel", "label": "Daniel", "sub": "8-3 Residensi Bangsar, Kuala Lumpur", "used_before": true }
+  ],
+  "payments": [
+    { "id": "shopeepay", "label": "ShopeePay", "sub": "RM 320.00 balance", "default": true },
+    { "id": "visa", "label": "Visa •• 4821" },
+    { "id": "cod", "label": "Cash on delivery" }
+  ],
+  "vouchers": [
+    { "id": "shop15", "label": "RM15 off", "min_spend": 150, "discount": 15 },
+    { "id": "freeship", "label": "Free standard shipping", "min_spend": 100, "delivery": "standard" }
+  ],
+  "past_order_standard_delivery": { "days": 3, "price": 0 },
+  "past_orders": [
+    { "id": "milo", "title": "Milo Activ-Go 1.5kg tin", "label": "Milo 1.5kg", "price": 38.90, "last_date": "2026-11-12" },
+    { "id": "rice", "title": "Jasmine rice 5kg", "label": "Jasmine rice 5kg", "price": 26.50, "last_date": "2026-11-03" },
+    { "id": "panadol", "title": "Panadol 20 tablets", "label": "Panadol 20 tablets", "price": 8.90, "last_date": "2026-10-20" },
+    { "id": "oil", "title": "Cooking oil 2kg", "label": "Cooking oil 2kg", "price": 14.20, "last_date": "2026-11-03" }
+  ]
+}

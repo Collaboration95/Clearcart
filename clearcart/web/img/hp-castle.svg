@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 169" role="img" aria-label="Wizard Castle toy box">
+  <rect width="220" height="169" fill="#e5dfed"/>
+  <ellipse cx="112" cy="144" rx="76" ry="10" fill="#51466e" opacity=".17"/>
+  <path d="M43 32l15-10h134l-15 10z" fill="#bcb0d8"/>
+  <path d="M177 32l15-10v106l-15 13z" fill="#51466e"/>
+  <rect x="43" y="32" width="134" height="109" rx="2" fill="#51466e"/>
+  <rect x="43" y="52" width="134" height="69" fill="#bcb0d8"/>
+  <path d="M43 95l58-20 76 12v34H43z" fill="#e5dfed"/>
+  <g transform="translate(43 31.5)"><path fill="#d1aa83" d="M14 84V58h22V40h16v19h16V43h12v14h15V39h14v45z"/><path fill="#524261" d="m31 43 13-21 13 21zm32 2 11-24 12 24zm28-3 11-22 12 22z"/><path fill="#59495b" d="M59 84V70l8-7 8 7v14z"/><path fill="#ffdb8f" d="M41 52h5v10h-5zm56-1h6v10h-6z"/></g>
+  <text x="52" y="46" fill="white" font-family="system-ui,sans-serif" font-weight="700" font-size="10">WIZARD CASTLE</text>
+  <text x="52" y="134" fill="white" font-family="system-ui,sans-serif" font-size="6" letter-spacing="1">BUILDING SET</text>
+</svg>

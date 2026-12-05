@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+  <title>Clearcart</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/css/app.css">
+  <script>
+    // Real phone (≤600px wide, or ?phone): only Grandma's screen, full-bleed, no scaling.
+    // Otherwise fit the 390×844 phone frame to any viewport (projector at 720p up to 1080p).
+    (() => {
+      const root = document.documentElement;
+      const forced = new URLSearchParams(location.search).has('phone');
+      const small = matchMedia('(max-width: 600px)');
+      const fit = () => {
+        const phoneView = forced || small.matches;
+        root.classList.toggle('phone-view', phoneView);
+        if (phoneView) return root.style.removeProperty('--phone-scale');
+        const narrow = innerWidth < 760;
+        const byHeight = (innerHeight - (narrow ? 24 : 40)) / 844;
+        const byWidth = narrow ? (innerWidth - 24) / 390 : (innerWidth * 0.42) / 390;
+        const scale = Math.max(0.55, Math.min(1.2, byHeight, byWidth));
+        root.style.setProperty('--phone-scale', scale.toFixed(4));
+      };
+      fit();
+      addEventListener('resize', fit);
+    })();
+  </script>
+</head>
+<body>
+  <main class="layout">
+    <div class="phone-slot">
+      <section class="phone" aria-label="Grandma's phone">
+        <div id="busy" class="busy"></div>
+        <div id="simple" class="simple" inert>
+          <button type="button" class="gear" data-open-settings aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button>
+          <div class="conversation">
+            <button type="button" id="orb" class="orb" aria-label="Talk to Momo" aria-pressed="false">
+              <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+            </button>
+            <p id="orb-state" class="orb-state" aria-hidden="true"></p>
+            <p id="caption" class="caption" aria-live="polite">Talk to Momo</p>
+            <p id="activity" class="activity" role="status"></p>
+            <p class="lock-pill conv-lock" aria-live="polite"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h1zm2 0h6V7a3 3 0 0 0-6 0v3z"/></svg><span>Only your tap can pay</span></p>
+          </div>
+          <section id="card" class="card" aria-label="Current choice" hidden></section>
+        </div>
+        <div id="settings" class="settings" hidden>
+          <div class="sheet-backdrop" data-close-settings></div>
+          <section class="sheet" role="dialog" aria-modal="true" aria-label="Settings">
+            <button type="button" id="start-over" class="sheet-row start-over">Start over</button>
+            <div class="seg" role="radiogroup" aria-label="Screen">
+              <button type="button" role="radio" data-set-mode="simple">Simple mode</button>
+              <button type="button" role="radio" data-set-mode="busy">Busy shop</button>
+            </div>
+            <button type="button" id="mute-momo" class="sheet-row toggle" role="switch" aria-checked="false"><span>Mute Momo</span><i class="switch" aria-hidden="true"></i></button>
+            <button type="button" class="sheet-close" data-close-settings>Close</button>
+          </section>
+        </div>
+      </section>
+    </div>
+    <section class="stage" aria-label="Demo stage">
+      <header class="stage-header">
+        <div class="titles">
+          <h1>Clearcart</h1>
+          <p class="subtitle"><span class="live-dot" aria-hidden="true"></span>Momo · live checkout</p>
+        </div>
+        <div class="header-side">
+          <p id="session" class="session" hidden></p>
+          <button id="say-toggle" type="button" class="quiet icon" aria-label="Type as Grandma (/)" aria-expanded="false" title="Type as Grandma ( / )"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6 10h1M9.5 10h1M13 10h1M16.5 10h1M7 14h10"/></svg></button>
+          <button id="reset" type="button" class="quiet">Reset</button>
+        </div>
+      </header>
+      <section class="rail" aria-labelledby="rail-heading">
+        <header class="rail-head">
+          <h2 id="rail-heading">Checkout</h2>
+          <ul id="side-orders" class="side-orders" aria-label="Other orders"></ul>
+          <span id="progress" class="progress"></span>
+        </header>
+        <p id="stage-activity" class="stage-activity" aria-hidden="true"></p>
+        <ol id="steps" class="steps" aria-label="Checkout progress"></ol>
+        <ul id="facts" class="facts" aria-label="Checked by code"></ul>
+        <p id="order-banner" class="order-banner" hidden></p>
+      </section>
+      <section class="transcript" aria-labelledby="transcript-heading">
+        <header><h2 id="transcript-heading">Conversation</h2><span id="mute"><kbd>M</kbd> Mute</span></header>
+        <div id="lines" class="lines" role="log" aria-label="Live transcript"></div>
+      </section>
+      <footer class="stage-foot">
+        <form id="say" hidden>
+          <input name="text" aria-label="Type as Grandma" placeholder="Type as Grandma…" required autocomplete="off">
+          <button>Send</button>
+        </form>
+        <p id="status" class="stage-status" role="status"></p>
+      </footer>
+    </section>
+  </main>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

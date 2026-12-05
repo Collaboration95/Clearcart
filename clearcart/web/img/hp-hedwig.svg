@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 169" role="img" aria-label="Snowy Owl toy box">
+  <rect width="220" height="169" fill="#dde6ec"/>
+  <ellipse cx="112" cy="144" rx="76" ry="10" fill="#38566b" opacity=".17"/>
+  <path d="M43 32l15-10h134l-15 10z" fill="#9ebed0"/>
+  <path d="M177 32l15-10v106l-15 13z" fill="#38566b"/>
+  <rect x="43" y="32" width="134" height="109" rx="2" fill="#38566b"/>
+  <rect x="43" y="52" width="134" height="69" fill="#9ebed0"/>
+  <path d="M43 95l58-20 76 12v34H43z" fill="#dde6ec"/>
+  <g transform="translate(43 31.5)"><path fill="#cad6df" d="M66 61 16 36l16 41 22 4zm4 0 50-25-16 41-22 4z"/><path fill="#fffaf0" d="M48 52V37l14 9h11l14-9v15l-2 28-17 9-17-9z"/><circle cx="59" cy="60" r="4"/><circle cx="76" cy="60" r="4"/><path fill="#dc9b33" d="m63 67 5 8 5-8z"/></g>
+  <text x="52" y="46" fill="white" font-family="system-ui,sans-serif" font-weight="700" font-size="10">SNOWY OWL</text>
+  <text x="52" y="134" fill="white" font-family="system-ui,sans-serif" font-size="6" letter-spacing="1">BUILDING SET</text>
+</svg>

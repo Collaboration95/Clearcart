@@ -1,0 +1,7 @@
+{
+  "name": "clearcart",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node server.js", "smoke": "node scripts/smoke.mjs" },
+  "engines": { "node": ">=26" }
+}

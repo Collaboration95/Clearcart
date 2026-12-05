@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 169" role="img" aria-label="Space Shuttle toy box">
+  <rect width="220" height="169" fill="#d7e6e5"/>
+  <ellipse cx="112" cy="144" rx="76" ry="10" fill="#31556d" opacity=".17"/>
+  <path d="M43 32l15-10h134l-15 10z" fill="#85c4c6"/>
+  <path d="M177 32l15-10v106l-15 13z" fill="#31556d"/>
+  <rect x="43" y="32" width="134" height="109" rx="2" fill="#31556d"/>
+  <rect x="43" y="52" width="134" height="69" fill="#85c4c6"/>
+  <path d="M43 95l58-20 76 12v34H43z" fill="#d7e6e5"/>
+  <g transform="translate(43 31.5)"><circle cx="98" cy="46" r="18" fill="#e9c383"/><path fill="#eceee7" d="M27 83 52 58l12-22 22-12-3 24-18 27-3 11-14-8z"/><path fill="#34556e" d="m67 39 13-10-4 14-9 6zm-8 20-9 15 9 7 4-10z"/><path fill="#f18a56" d="m34 79-13 13 22-10z"/></g>
+  <text x="52" y="46" fill="white" font-family="system-ui,sans-serif" font-weight="700" font-size="10">SPACE SHUTTLE</text>
+  <text x="52" y="134" fill="white" font-family="system-ui,sans-serif" font-size="6" letter-spacing="1">BUILDING SET</text>
+</svg>

@@ -1,0 +1,123 @@
+[
+  {
+    "id": "hp-express",
+    "title": "Harry Potter Hogwarts Express Train",
+    "price": 179,
+    "age": "8+",
+    "pieces": 412,
+    "figures": [
+      "Harry",
+      "Ron",
+      "Hermione"
+    ],
+    "size": "30 cm long",
+    "summary": "Build the Hogwarts train and platform.",
+    "difficulty": "A ten-year-old can finish it in an afternoon or two.",
+    "in_box": "Train, carriage, platform and three figures",
+    "rating": 4.9,
+    "sold": 826,
+    "image": "/img/hp-express.svg"
+  },
+  {
+    "id": "hp-greathall",
+    "title": "Harry Potter Hogwarts Great Hall",
+    "price": 209,
+    "age": "8+",
+    "pieces": 538,
+    "figures": [
+      "Harry",
+      "Dumbledore",
+      "Nearly Headless Nick"
+    ],
+    "size": "29 cm tall",
+    "summary": "Build the hall where Harry eats with his friends.",
+    "difficulty": "A ten-year-old can build it over two afternoons.",
+    "in_box": "Great Hall, tables and three figures",
+    "rating": 4.8,
+    "sold": 518,
+    "image": "/img/hp-greathall.svg"
+  },
+  {
+    "id": "hp-hedwig",
+    "title": "Harry Potter Hedwig the Owl",
+    "price": 159,
+    "age": "10+",
+    "pieces": 630,
+    "figures": [],
+    "size": "34 cm wingspan",
+    "summary": "Turn the handle to flap the owl’s wings.",
+    "difficulty": "The moving wings take some patience to assemble.",
+    "in_box": "Hedwig, moving wings and display stand",
+    "rating": 4.8,
+    "sold": 392,
+    "image": "/img/hp-hedwig.svg"
+  },
+  {
+    "id": "hp-castle",
+    "title": "Harry Potter Hogwarts Castle Collector's Edition",
+    "price": 1899,
+    "age": "18+",
+    "pieces": 6020,
+    "figures": [
+      "27 figures"
+    ],
+    "size": "58 cm tall",
+    "summary": "Build a display model of Hogwarts with towers and classrooms.",
+    "difficulty": "This adult display build takes several sittings.",
+    "in_box": "Castle, grounds and 27 figures",
+    "rating": 4.9,
+    "sold": 87,
+    "image": "/img/hp-castle.svg"
+  },
+  {
+    "id": "ninjago-dragon",
+    "title": "Ninja Fire Dragon",
+    "price": 149,
+    "age": "8+",
+    "pieces": 380,
+    "figures": [
+      "4 ninjas"
+    ],
+    "size": "28 cm long",
+    "summary": "Pose the dragon’s wings and tail.",
+    "difficulty": "An eight-year-old can build it in an afternoon.",
+    "in_box": "Dragon and four ninjas",
+    "rating": 4.7,
+    "sold": 405,
+    "image": "/img/ninjago-dragon.svg"
+  },
+  {
+    "id": "city-fire",
+    "title": "City Fire Station",
+    "price": 229,
+    "age": "6+",
+    "pieces": 540,
+    "figures": [
+      "5 firefighters"
+    ],
+    "size": "26 cm wide",
+    "summary": "Build a fire station with a truck and garage.",
+    "difficulty": "The truck and station can be built separately.",
+    "in_box": "Station, truck and five firefighters",
+    "rating": 4.8,
+    "sold": 317,
+    "image": "/img/city-fire.svg"
+  },
+  {
+    "id": "space-shuttle",
+    "title": "Space Shuttle Explorer",
+    "price": 199,
+    "age": "9+",
+    "pieces": 470,
+    "figures": [
+      "2 astronauts"
+    ],
+    "size": "31 cm long",
+    "summary": "Open the shuttle bay to deploy a satellite.",
+    "difficulty": "A nine-year-old can build it in a couple of sittings.",
+    "in_box": "Shuttle, satellite and two astronauts",
+    "rating": 4.7,
+    "sold": 231,
+    "image": "/img/space-shuttle.svg"
+  }
+]
