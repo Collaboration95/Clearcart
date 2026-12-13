@@ -8,7 +8,9 @@
 
 Grandma Mary, 72, wants to buy her grandson Daniel a Christmas present on her own. All she knows is "the wizard boy with glasses, Lego". Shopping apps beat her with tiny text, vouchers, variants, address pickers and delivery options. **Clearcart is a voice helper called Momo that talks it through with her, finds the right set and walks her through every checkout step out loud. She taps once, on Buy.**
 
-[**Open Clearcart ↗**](https://47-130-87-84.sslip.io) (on a phone you get Grandma's screen; on a laptop, the phone plus the live checkout rail)
+[**Watch the checkout demo**](docs/images/banner.gif) · [**Run Clearcart locally**](#run-locally)
+
+The hosted demo has been retired.
 
 > **Everything runs from [`clearcart/`](clearcart/)**, the source code for our submission.
 
